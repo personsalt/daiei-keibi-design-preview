@@ -29,7 +29,7 @@ $voices = new WP_Query(
 		<div class="recruit__copy">
 			<p class="eyebrow eyebrow--accent reveal">JOIN OUR TEAM</p>
 			<h2 class="reveal" id="recruit-title">未経験から、<br>地域の安全を守る仕事へ。</h2>
-			<p class="recruit__lead reveal">日勤8,500円～、週2～3日から。自由シフトで始められます。</p>
+			<p class="recruit__lead reveal">日勤8,750円、週2～3日から。自由シフトで始められます。</p>
 			<p class="reveal">工事現場での交通誘導を中心に、イベント会場の警備などを行います。未経験者向けの研修で、警備業の基礎から実際の業務まで丁寧に指導します。</p>
 			<div class="recruit__badges reveal" aria-label="採用方針">
 				<span>未経験歓迎</span>

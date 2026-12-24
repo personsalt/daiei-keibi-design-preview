@@ -45,7 +45,7 @@ function daiei_company_defaults() {
  */
 function daiei_recruitment_defaults() {
 	return array(
-		'phone'             => '090-1573-0761',
+		'phone'             => '070-4740-2944',
 		'contact'           => '岡本',
 		'employment'        => 'アルバイト・パート',
 		'interview_address' => '〒790-0823 愛媛県松山市清水町3丁目43-12',

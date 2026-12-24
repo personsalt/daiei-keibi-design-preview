@@ -48,7 +48,7 @@ $benefit_items = array(
 	'資格取得支援制度',
 	'日給保証',
 	'個室寮完備・原付貸出制度',
-	'入社祝い金30,000円（入社60日後に支給）',
+	'入社祝い金30,000円（入社60日稼働後に支給）',
 	'未経験者向け研修制度',
 	'各種社会保険完備（雇用保険、健康保険、労災保険、厚生年金保険）',
 	'友達紹介ボーナス',
@@ -121,20 +121,20 @@ $feature_items = array(
 				<section class="job-offer__pay" aria-labelledby="job-pay-title">
 					<h4 id="job-pay-title">給与</h4>
 					<div class="pay-cards">
-						<div><span>日勤・未経験者</span><strong>日給8,500円～</strong></div>
-						<div><span>日勤・資格保有者</span><strong>日給9,000円～</strong></div>
-						<div><span>夜勤・未経験者</span><strong>日給11,600円～</strong></div>
-						<div><span>夜勤・資格保有者</span><strong>日給12,600円～</strong></div>
+						<div><span>日勤・一般隊員</span><strong>日給8,750円</strong></div>
+						<div><span>日勤・資格保有者</span><strong>日給9,300円</strong></div>
+						<div><span>夜勤・一般隊員</span><strong>日給10,940円</strong></div>
+						<div><span>夜勤・資格保有者</span><strong>日給11,625円</strong></div>
 					</div>
 					<ul class="job-inline-notes">
-						<li>試用期間中は日給8,300円（最大3か月）</li>
+						<li>試用期間なし</li>
 						<li>資格手当、その他各種手当あり</li>
 						<li>交通費は規定内で一部支給</li>
 						<li>日給保証・給与手渡し対応</li>
 						<li>日払い・週払い・月払いから選択可能</li>
 					</ul>
-					<p class="monthly-example"><span>月収例／未経験・週5日・月22日勤務</span><strong>187,000円～</strong><small>日給8,500円 × 22日</small></p>
-					<p class="joining-bonus"><span>入社祝い金</span><strong>30,000円</strong><small>入社60日後に支給</small></p>
+					<p class="monthly-example"><span>月収例／一般隊員・週5日・月22日勤務</span><strong>192,500円</strong><small>日給8,750円 × 22日</small></p>
+					<p class="joining-bonus"><span>入社祝い金</span><strong>30,000円</strong><small>入社60日稼働後に支給</small></p>
 				</section>
 
 				<dl class="job-offer__table">
