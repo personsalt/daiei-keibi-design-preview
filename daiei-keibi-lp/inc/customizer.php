@@ -141,7 +141,7 @@ function daiei_customize_register( $wp_customize ) {
 	);
 
 	$recruitment_fields = array(
-		'phone'             => array( '採用専用電話番号', '090-1573-0761' ),
+		'phone'             => array( '採用専用電話番号', '070-4740-2944' ),
 		'contact'           => array( '採用担当者', '岡本' ),
 		'employment'        => array( '雇用形態', 'アルバイト・パート' ),
 		'interview_address' => array( '面接場所', '〒790-0823 愛媛県松山市清水町3丁目43-12' ),
